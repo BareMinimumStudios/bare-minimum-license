@@ -1,71 +1,29 @@
-The Bare Minimum License (BML) v1.0
------------------------------------
-"This license does the bare minimum to protect you, but at least it does something."
+# The Bare Minimum License (BML)
 
-Copyright (c) <YEAR> <COPYRIGHT HOLDER>
+The [Bare Minimum License v1.1](LICENSE) is a custom license template for mods
+and other projects that ship code and assets together. For projects that
+publish their source code, BML is a source-available license with restrictions
+on standalone reposting.
 
-This Work may include both code (software, scripts, binaries) and assets
-(artwork, textures, models, sounds, music, documentation). The following
-terms apply:
+## Apply the license
 
-1. Attribution
-   You must keep this copyright notice and license text in all copies or
-   substantial portions of the Work.
+1. Copy [LICENSE](LICENSE) into your project's repository and distributions.
+2. Replace the year and copyright holder placeholders with your project's details.
+3. Identify third-party material and include the notices and license texts its
+   terms require.
 
-2. Code Permissions
-   You may freely use, copy, modify, merge, publish, distribute,
-   sublicense, and/or sell the code portions of this Work, provided that
-   you comply with the Anti-Reposting clause below.
+Projects already using v1.0 can find that text in the repository history.
+This template revision does not change the terms of previously released copies.
 
-3. Asset Restrictions
-   Assets included in this Work (artwork, textures, models, sounds,
-   music, documentation) may only be used as part of this Work. They may
-   not be extracted, republished, modified, mirrored, or redistributed
-   separately without the express written permission of the copyright
-   holder.
+## Common scenarios
 
-   Exception: Non-commercial community uses such as screenshots,
-   gameplay videos, reviews, thumbnails, commentary, and fan art are
-   permitted, provided they include attribution where reasonable and do
-   not claim to be official works.
+| Scenario | BML v1.1 terms |
+| --- | --- |
+| Reuse code in an independent project | Keep the applicable notices and license terms. |
+| Publish a substantively modified fork | Keep the notices. Included assets must remain unmodified unless you have written permission. |
+| Publish a standalone mirror of the original mod | Obtain written permission from the applicable copyright holder. |
+| Bundle the unchanged mod with other mods in a modpack | Keep the required notices and follow applicable third-party terms. |
+| Post a non-commercial gameplay video or fan work | Credit the project where reasonably practicable and make its unofficial status clear. |
+| Reuse textures or sounds in a separate project | Obtain written permission from the applicable copyright holder. |
 
-4. Anti-Reposting
-   You may not redistribute this Work in substantially unmodified form on
-   third-party modding platforms, websites, or repositories (including but not
-   limited to CurseForge, Modrinth, 9Minecraft, and their mirrors) unless you
-   are the copyright holder or have explicit written permission.
-
-   This restriction does not apply to derivative works, forks, or independent
-   projects that incorporate portions of the code under the terms of this License.
-
-5. Patent Protection
-   Each contributor grants a perpetual, worldwide, non-exclusive,
-   royalty-free, irrevocable patent license to make, use, and distribute
-   the code portions of this Work. If you initiate patent litigation
-   claiming that the Work infringes a patent, your rights under this
-   License terminate immediately.
-
-6. Contributions
-   By submitting code, assets, or other materials to this Work, you agree
-   that your contributions are licensed under the Bare Minimum License.
-
-7. Modpacks
-   You may include this Work in publicly distributed modpacks provided you
-   comply with Attribution (Section 1) and Anti-Reposting (Section 4).
-   Modpacks may not extract or reuse assets outside of this Work.
-
-8. Trademarks & Naming
-   You may not use the original project name, branding, or trademarks in a
-   way that suggests your fork, port, or derivative is the official version.
-   Reasonable descriptive uses (e.g., "Fork of <Project>", "<Project>: Director’s
-   Cut", or "Unofficial <Project> Port") are permitted, provided they clearly
-   distinguish your project from the original.
-
-9. Warranty Disclaimer
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL
-   THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR
-   OTHER LIABILITY, WHETHER IN CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
-   OUT OF, OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN
-   THE WORK.
+See [LICENSE](LICENSE) for the full terms.
